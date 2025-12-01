@@ -2,3 +2,6 @@
 - Gato
 - Canario
 - Oveja
+- Caballo
+- Loro
+- Colibri
